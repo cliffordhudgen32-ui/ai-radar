@@ -1,0 +1,605 @@
+[
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "description": "OpenAI 推出的 AI 对话助手，基于 GPT-4 模型，支持多轮对话、代码生成、文本创作等。",
+    "category": "chatbot",
+    "url": "https://chat.openai.com",
+    "isFree": true,
+    "features": [
+      "多轮对话",
+      "代码生成",
+      "文本创作",
+      "图片理解",
+      "联网搜索",
+      "插件系统"
+    ],
+    "faq": [
+      {
+        "question": "ChatGPT 免费吗？",
+        "answer": "ChatGPT 提供免费版本，使用 GPT-3.5 模型。GPT-4 需要订阅 ChatGPT Plus（$20/月）。"
+      },
+      {
+        "question": "ChatGPT 支持中文吗？",
+        "answer": "支持，ChatGPT 支持包括中文在内的多种语言。"
+      },
+      {
+        "question": "ChatGPT 的数据截止到什么时候？",
+        "answer": "GPT-4 的训练数据截止到 2024 年初，但可以通过联网获取最新信息。"
+      }
+    ]
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "description": "Anthropic 开发的 AI 助手，以安全性和有用性著称，支持超长上下文（200K tokens）。",
+    "category": "chatbot",
+    "url": "https://claude.ai",
+    "isFree": true,
+    "features": [
+      "200K 上下文",
+      "代码分析",
+      "文档理解",
+      "安全对齐",
+      "Artifacts"
+    ],
+    "faq": [
+      {
+        "question": "Claude 和 ChatGPT 哪个好？",
+        "answer": "各有优势。Claude 在长文本处理和代码分析方面表现优秀，ChatGPT 在插件生态方面更丰富。"
+      },
+      {
+        "question": "Claude 免费吗？",
+        "answer": "Claude 提供免费版本，Claude Pro 订阅 $20/月。"
+      }
+    ]
+  },
+  {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "description": "顶级 AI 图像生成工具，通过文字描述生成高质量艺术作品和图片。",
+    "category": "image",
+    "url": "https://midjourney.com",
+    "isFree": false,
+    "features": [
+      "文生图",
+      "图生图",
+      "风格迁移",
+      "高分辨率",
+      "局部重绘"
+    ],
+    "faq": [
+      {
+        "question": "Midjourney 怎么用？",
+        "answer": "通过 Discord 或 Midjourney 官网使用，输入文字描述即可生成图片。"
+      },
+      {
+        "question": "Midjourney 多少钱？",
+        "answer": "基础计划 $10/月，标准计划 $30/月，专业计划 $60/月。"
+      }
+    ]
+  },
+  {
+    "slug": "cursor",
+    "name": "Cursor",
+    "description": "AI 驱动的代码编辑器，基于 VS Code，集成 GPT-4 和 Claude，大幅提升编程效率。",
+    "category": "code",
+    "url": "https://cursor.sh",
+    "isFree": true,
+    "features": [
+      "AI 代码补全",
+      "代码对话",
+      "Bug 修复",
+      "代码解释",
+      "多模型支持"
+    ],
+    "faq": [
+      {
+        "question": "Cursor 免费吗？",
+        "answer": "Cursor 提供免费版（有限次数），Pro 版 $20/月。"
+      },
+      {
+        "question": "Cursor 和 VS Code 有什么区别？",
+        "answer": "Cursor 基于 VS Code，但深度集成了 AI 功能，可以理解整个代码库。"
+      }
+    ]
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity AI",
+    "description": "AI 搜索引擎，结合大语言模型和实时网络搜索，提供带引用的精准答案。",
+    "category": "search",
+    "url": "https://perplexity.ai",
+    "isFree": true,
+    "features": [
+      "AI 搜索",
+      "实时信息",
+      "来源引用",
+      "学术搜索",
+      "多模型"
+    ],
+    "faq": [
+      {
+        "question": "Perplexity 比 Google 好吗？",
+        "answer": "Perplexity 直接给出答案和引用，适合研究和学习。Google 适合浏览网页。"
+      },
+      {
+        "question": "Perplexity 免费吗？",
+        "answer": "基础搜索免费，Pro 版 $20/月提供更多功能。"
+      }
+    ]
+  },
+  {
+    "slug": "dall-e-3",
+    "name": "DALL-E 3",
+    "description": "OpenAI 的 AI 图像生成模型，与 ChatGPT 深度集成，理解复杂文字描述。",
+    "category": "image",
+    "url": "https://openai.com/dall-e-3",
+    "isFree": false,
+    "features": [
+      "文生图",
+      "ChatGPT 集成",
+      "文字渲染",
+      "风格多样"
+    ],
+    "faq": [
+      {
+        "question": "DALL-E 3 怎么用？",
+        "answer": "通过 ChatGPT Plus 订阅使用，或通过 API 调用。"
+      },
+      {
+        "question": "DALL-E 3 和 Midjourney 哪个好？",
+        "answer": "DALL-E 3 对文字理解更好，Midjourney 艺术风格更强。"
+      }
+    ]
+  },
+  {
+    "slug": "suno",
+    "name": "Suno",
+    "description": "AI 音乐生成工具，输入文字描述或歌词即可生成完整的歌曲，包括人声和伴奏。",
+    "category": "audio",
+    "url": "https://suno.com",
+    "isFree": true,
+    "features": [
+      "文字生音乐",
+      "歌词创作",
+      "多种风格",
+      "人声合成",
+      "伴奏生成"
+    ],
+    "faq": [
+      {
+        "question": "Suno 免费吗？",
+        "answer": "每天可免费生成 5 首歌曲，Pro 版 $10/月。"
+      },
+      {
+        "question": "Suno 生成的音乐可以商用吗？",
+        "answer": "Pro 版用户可以商用，免费版仅供个人使用。"
+      }
+    ]
+  },
+  {
+    "slug": "runway",
+    "name": "Runway",
+    "description": "AI 视频生成和编辑平台，支持文生视频、图生视频、视频风格迁移等。",
+    "category": "video",
+    "url": "https://runwayml.com",
+    "isFree": false,
+    "features": [
+      "文生视频",
+      "图生视频",
+      "视频编辑",
+      "绿幕抠图",
+      "运动追踪"
+    ],
+    "faq": [
+      {
+        "question": "Runway 免费吗？",
+        "answer": "提供有限免费额度，Standard $12/月，Pro $28/月。"
+      },
+      {
+        "question": "Runway 能生成多长的视频？",
+        "answer": "Gen-3 可以生成 10-16 秒的视频片段。"
+      }
+    ]
+  },
+  {
+    "slug": "notion-ai",
+    "name": "Notion AI",
+    "description": "Notion 内置的 AI 助手，帮助写作、总结、翻译、头脑风暴，与笔记深度集成。",
+    "category": "productivity",
+    "url": "https://notion.so/product/ai",
+    "isFree": false,
+    "features": [
+      "AI 写作",
+      "内容总结",
+      "翻译",
+      "头脑风暴",
+      "数据库查询"
+    ],
+    "faq": [
+      {
+        "question": "Notion AI 多少钱？",
+        "answer": "Notion AI 作为附加功能 $10/月/人。"
+      },
+      {
+        "question": "Notion AI 支持中文吗？",
+        "answer": "支持，可以用中文进行写作、翻译和总结。"
+      }
+    ]
+  },
+  {
+    "slug": "github-copilot",
+    "name": "GitHub Copilot",
+    "description": "GitHub 和 OpenAI 合作的 AI 编程助手，在 IDE 中提供实时代码建议和补全。",
+    "category": "code",
+    "url": "https://github.com/features/copilot",
+    "isFree": false,
+    "features": [
+      "代码补全",
+      "代码解释",
+      "Bug 修复",
+      "测试生成",
+      "多语言支持"
+    ],
+    "faq": [
+      {
+        "question": "GitHub Copilot 多少钱？",
+        "answer": "Individual $10/月，Business $19/月/人。学生免费。"
+      },
+      {
+        "question": "支持哪些 IDE？",
+        "answer": "VS Code、Visual Studio、JetBrains 全家桶、Neovim 等。"
+      }
+    ]
+  },
+  {
+    "slug": "grammarly",
+    "name": "Grammarly",
+    "description": "AI 写作助手，提供语法检查、风格建议、语气调整和文本生成功能。",
+    "category": "writing",
+    "url": "https://grammarly.com",
+    "isFree": true,
+    "features": [
+      "语法检查",
+      "风格建议",
+      "语气检测",
+      "AI 生成",
+      "多平台"
+    ],
+    "faq": [
+      {
+        "question": "Grammarly 免费吗？",
+        "answer": "基础语法检查免费，Premium $12/月提供更多功能。"
+      },
+      {
+        "question": "Grammarly 支持中文吗？",
+        "answer": "目前仅支持英文。"
+      }
+    ]
+  },
+  {
+    "slug": "canva-ai",
+    "name": "Canva AI",
+    "description": "Canva 集成的 AI 设计工具，支持文生图、模板生成、背景移除等设计功能。",
+    "category": "design",
+    "url": "https://canva.com",
+    "isFree": true,
+    "features": [
+      "AI 生图",
+      "模板生成",
+      "背景移除",
+      "文字效果",
+      "品牌套件"
+    ],
+    "faq": [
+      {
+        "question": "Canva AI 免费吗？",
+        "answer": "Canva 免费版包含部分 AI 功能，Pro 版 $13/月解锁全部。"
+      },
+      {
+        "question": "Canva 适合专业设计吗？",
+        "answer": "Canva 适合快速设计和社交媒体内容，专业设计建议使用 Adobe 系列。"
+      }
+    ]
+  },
+  {
+    "slug": "eleven-labs",
+    "name": "ElevenLabs",
+    "description": "AI 语音合成平台，支持高保真语音克隆、多语言配音和语音设计。",
+    "category": "audio",
+    "url": "https://elevenlabs.io",
+    "isFree": true,
+    "features": [
+      "语音克隆",
+      "多语言配音",
+      "语音设计",
+      "API 接口",
+      "实时语音"
+    ],
+    "faq": [
+      {
+        "question": "ElevenLabs 免费吗？",
+        "answer": "提供免费额度（每月 10,000 字符），Starter $5/月。"
+      },
+      {
+        "question": "ElevenLabs 支持中文吗？",
+        "answer": "支持中文语音合成，效果较好。"
+      }
+    ]
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "description": "AI 营销内容生成平台，帮助创建博客、广告、社交媒体内容和营销文案。",
+    "category": "writing",
+    "url": "https://jasper.ai",
+    "isFree": false,
+    "features": [
+      "营销文案",
+      "博客生成",
+      "广告文案",
+      "品牌声音",
+      "SEO 优化"
+    ],
+    "faq": [
+      {
+        "question": "Jasper 多少钱？",
+        "answer": "Creator $49/月，Pro $69/月/人。"
+      },
+      {
+        "question": "Jasper 和 ChatGPT 有什么区别？",
+        "answer": "Jasper 专注于营销内容，提供品牌声音、模板和团队协作功能。"
+      }
+    ]
+  },
+  {
+    "slug": "poe",
+    "name": "Poe",
+    "description": "Quora 推出的 AI 聊天平台，聚合了 GPT-4、Claude、Llama 等多种模型。",
+    "category": "chatbot",
+    "url": "https://poe.com",
+    "isFree": true,
+    "features": [
+      "多模型聚合",
+      "自定义 Bot",
+      "API 访问",
+      "模型对比"
+    ],
+    "faq": [
+      {
+        "question": "Poe 免费吗？",
+        "answer": "基础功能免费，Premium $20/月提供更多模型和次数。"
+      },
+      {
+        "question": "Poe 支持哪些模型？",
+        "answer": "GPT-4、Claude、Llama、Gemini、Mistral 等主流模型。"
+      }
+    ]
+  },
+  {
+    "slug": "stable-diffusion",
+    "name": "Stable Diffusion",
+    "description": "开源 AI 图像生成模型，可本地部署，支持文生图、图生图和模型微调。",
+    "category": "image",
+    "url": "https://stability.ai",
+    "isFree": true,
+    "features": [
+      "开源免费",
+      "本地部署",
+      "文生图",
+      "图生图",
+      "模型微调",
+      "ControlNet"
+    ],
+    "faq": [
+      {
+        "question": "Stable Diffusion 免费吗？",
+        "answer": "模型开源免费，但需要显卡。也可以通过 DreamStudio 在线使用。"
+      },
+      {
+        "question": "需要什么配置？",
+        "answer": "建议 8GB 以上显存的 NVIDIA 显卡。"
+      }
+    ]
+  },
+  {
+    "slug": "descript",
+    "name": "Descript",
+    "description": "AI 视频和播客编辑工具，支持文字编辑视频、语音克隆、自动字幕等。",
+    "category": "video",
+    "url": "https://descript.com",
+    "isFree": true,
+    "features": [
+      "文字编辑视频",
+      "语音克隆",
+      "自动字幕",
+      "去除填充词",
+      "绿幕"
+    ],
+    "faq": [
+      {
+        "question": "Descript 免费吗？",
+        "answer": "提供免费版（1 小时转录），Hobbyist $24/月。"
+      },
+      {
+        "question": "Descript 适合什么场景？",
+        "answer": "适合播客制作、YouTube 视频编辑和在线课程制作。"
+      }
+    ]
+  },
+  {
+    "slug": "gamma",
+    "name": "Gamma",
+    "description": "AI 演示文稿生成工具，输入主题即可自动生成精美的 PPT、文档和网页。",
+    "category": "productivity",
+    "url": "https://gamma.app",
+    "isFree": true,
+    "features": [
+      "AI PPT 生成",
+      "文档生成",
+      "网页生成",
+      "模板丰富",
+      "实时协作"
+    ],
+    "faq": [
+      {
+        "question": "Gamma 免费吗？",
+        "answer": "提供免费额度，Plus $10/月。"
+      },
+      {
+        "question": "Gamma 和 PowerPoint 哪个好？",
+        "answer": "Gamma 更适合快速创建演示文稿，PowerPoint 更适合精细控制。"
+      }
+    ]
+  },
+  {
+    "slug": "otter-ai",
+    "name": "Otter.ai",
+    "description": "AI 会议记录工具，实时转录会议内容、生成摘要、提取待办事项。",
+    "category": "productivity",
+    "url": "https://otter.ai",
+    "isFree": true,
+    "features": [
+      "实时转录",
+      "会议摘要",
+      "待办提取",
+      "Zoom 集成",
+      "搜索功能"
+    ],
+    "faq": [
+      {
+        "question": "Otter.ai 免费吗？",
+        "answer": "每月 300 分钟免费转录，Pro $17/月。"
+      },
+      {
+        "question": "Otter.ai 支持中文吗？",
+        "answer": "目前主要支持英文，中文支持有限。"
+      }
+    ]
+  },
+  {
+    "slug": "figma-ai",
+    "name": "Figma AI",
+    "description": "Figma 集成的 AI 设计功能，支持自动布局、设计建议和组件生成。",
+    "category": "design",
+    "url": "https://figma.com",
+    "isFree": true,
+    "features": [
+      "AI 布局",
+      "设计建议",
+      "组件生成",
+      "自动命名",
+      "原型生成"
+    ],
+    "faq": [
+      {
+        "question": "Figma AI 免费吗？",
+        "answer": "Figma 免费版包含部分 AI 功能，Professional $15/月/人。"
+      },
+      {
+        "question": "Figma AI 能做什么？",
+        "answer": "可以自动生成布局、重命名图层、建议颜色和生成占位内容。"
+      }
+    ]
+  },
+  {
+    "slug": "character-ai",
+    "name": "Character.AI",
+    "description": "AI 角色扮演平台，可以与各种虚构或真实角色进行对话互动。",
+    "category": "chatbot",
+    "url": "https://character.ai",
+    "isFree": true,
+    "features": [
+      "角色扮演",
+      "自定义角色",
+      "群聊模式",
+      "语音对话"
+    ],
+    "faq": [
+      {
+        "question": "Character.AI 免费吗？",
+        "answer": "基础功能免费，c.ai+ $10/月提供更快响应和优先访问。"
+      },
+      {
+        "question": "Character.AI 安全吗？",
+        "answer": "平台有内容过滤机制，适合 13 岁以上用户。"
+      }
+    ]
+  },
+  {
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "description": "AI 视频生成平台，输入文字即可生成专业级真人风格的讲解视频。",
+    "category": "video",
+    "url": "https://synthesia.io",
+    "isFree": false,
+    "features": [
+      "AI 数字人",
+      "文字转视频",
+      "多语言",
+      "自定义形象",
+      "模板库"
+    ],
+    "faq": [
+      {
+        "question": "Synthesia 多少钱？",
+        "answer": "Starter $22/月，Creator $67/月。"
+      },
+      {
+        "question": "Synthesia 的视频真实吗？",
+        "answer": "AI 数字人效果逼真，适合企业培训和营销视频。"
+      }
+    ]
+  },
+  {
+    "slug": "replit-ai",
+    "name": "Replit AI",
+    "description": "在线代码 IDE，集成 AI 编程助手，支持一键部署和多人协作。",
+    "category": "code",
+    "url": "https://replit.com",
+    "isFree": true,
+    "features": [
+      "在线 IDE",
+      "AI 代码补全",
+      "一键部署",
+      "多人协作",
+      "多语言支持"
+    ],
+    "faq": [
+      {
+        "question": "Replit 免费吗？",
+        "answer": "基础功能免费，Replit Core $25/月提供更多资源和 AI 功能。"
+      },
+      {
+        "question": "Replit 适合什么场景？",
+        "answer": "适合快速原型开发、学习编程和小型项目部署。"
+      }
+    ]
+  },
+  {
+    "slug": "deepl",
+    "name": "DeepL",
+    "description": "AI 翻译工具，翻译质量公认业界领先，支持 30+ 种语言互译。",
+    "category": "writing",
+    "url": "https://deepl.com",
+    "isFree": true,
+    "features": [
+      "高质量翻译",
+      "30+ 语言",
+      "文档翻译",
+      "API 接口",
+      "术语表"
+    ],
+    "faq": [
+      {
+        "question": "DeepL 免费吗？",
+        "answer": "基础翻译免费，Pro 版 $9/月提供更多功能和字数。"
+      },
+      {
+        "question": "DeepL 比 Google 翻译好吗？",
+        "answer": "在欧洲语言方面 DeepL 通常更自然，中文翻译两者各有千秋。"
+      }
+    ]
+  }
+]
